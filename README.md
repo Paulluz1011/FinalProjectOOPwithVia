@@ -1,5 +1,9 @@
 # Human Resource Information System (HRIS)
 
+ADD /lib
+sqlite-jdbc-3.54.1.0.jar
+posssibble naay malware: https://sourceforge.net/projects/sqlite-jdbc-driver.mirror/
+
 ## 1. Project Overview
 
 The **Human Resource Information System (HRIS)** is a Java-based application intended for CSCC20 class of 2026-2027, to demonstrate Object-Oriented Programming concepts: Encapsulation, Abstraction, Inheritance, and Polymorphism.
